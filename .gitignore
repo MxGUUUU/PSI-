@@ -54,3 +54,12 @@ m4/lt~obsolete.m4
 
 # Generated Makefile
 Makefile
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
